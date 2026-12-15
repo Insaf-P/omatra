@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omatra — Home</title>
+<meta name="description" content="OMATRA — Orient Agents for Trading Co. Trucks, concrete equipment and tires from ASTRA, SERMAC, ARMEC, PROMETEON, SINOTRUK and ALLIANCE, with parts and service across Saudi Arabia.">
+<link rel="alternate" hreflang="ar" href="ar.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{color:inherit}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes zoomout{from{transform:scale(1.1)}to{transform:scale(1)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.85)}50%{box-shadow:0 0 0 8px rgba(255,255,255,0)}}
+.in{animation:up 1s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.38s}.d4{animation-delay:.52s}
+.kb{animation:zoomout 2.6s cubic-bezier(.2,.7,.2,1) both}
+.dot{animation:pulse 2.2s ease-in-out infinite}
+.mq{animation:marquee 38s linear infinite}
+.mqw:hover .mq{animation-play-state:paused}
+.spin{animation:spin 80s linear infinite}
+.spin2{animation:spin 120s linear infinite reverse}
+.fx{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s cubic-bezier(.2,.7,.2,1),background-color .3s,color .3s,border-color .3s}
+.lift:hover{transform:translateY(-6px);box-shadow:0 28px 56px -24px rgba(17,58,152,.35)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(0,0,0,.35)}
+.arr{transition:translate .35s cubic-bezier(.2,.7,.2,1)}
+.btn:hover .arr,.card:hover .arr{translate:4px 0}
+.track{scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc((100% - 48px) / 3);min-width:0;scroll-snap-align:start}
+@media (max-width:1000px){.slide{flex-basis:calc((100% - 24px) / 2)}}
+@media (max-width:640px){.slide{flex-basis:85%}}
+.nav:hover{background-color:#0B2A73!important;border-color:#0B2A73!important;color:#FFFFFF!important}
+.pill:hover{background-color:rgba(255,255,255,.14)}
+.ph{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph,.media:hover .ph{transform:scale(1.06)}
+.card:hover .go,.go:hover{background-color:#113A98!important;border-color:#113A98!important;color:#FFFFFF!important}
+.ic{transition:transform .5s cubic-bezier(.2,.7,.2,1),background-color .3s}
+.lift:hover .ic{transform:rotate(-8deg) scale(1.08);background-color:#113A98!important;color:#FFFFFF!important}
+.nl{background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .35s,color .3s}
+.nl:hover{background-size:100% 1px;color:#113A98}
+@supports (animation-timeline: view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+.btns-m{display:none!important}
+.menubtn{display:none!important}
+.mlink:hover{background-color:#F0F4FB}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mnav{animation:drop .3s cubic-bezier(.2,.7,.2,1) both}
+@media (min-width:1025px){.mnav{display:none!important}}
+@media (max-width:1024px){
+.btns-m{display:flex!important}
+.btns-d{display:none!important}
+.menubtn{display:flex!important}
+.mainnav{display:none!important}
+.hero{min-height:0!important;background-color:#2F6FAD!important}
+.heroimg{top:auto!important;bottom:0!important;left:50%!important;right:auto!important;width:max(100%,620px)!important;height:auto!important;translate:-50% 0;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 22%);mask-image:linear-gradient(to bottom,transparent,#000 22%)}
+.herobody{padding-bottom:max(200px,30vw)!important}
+}
+@media (max-width:640px){
+.px{padding-left:20px!important;padding-right:20px!important}
+.hdr{padding:14px 12px!important;flex-wrap:nowrap!important;gap:6px!important}
+.hdr .menubtn{width:40px!important;height:40px!important;flex-basis:40px!important}
+.hdr>div{gap:4px!important}
+.hdr img{height:28px!important}
+.hdr .btn{padding:10px 12px!important;font-size:12px!important;white-space:nowrap}
+.hdr .btn .arr{display:none}
+.hdr .pill{padding:8px 4px!important;font-size:13px!important;white-space:nowrap}
+.herobody{padding-top:16px!important}
+.cta{padding:56px 22px!important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.mnav[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<div style="width: 100%; background: #FFFFFF; color: #0B1530; font-family: Montserrat, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<section style="padding: 16px">
+<div class="hero" style="position: relative; border-radius: 28px; overflow: hidden; background: #2C74C2; color: #FFFFFF; min-height: 920px; display: flex; flex-direction: column">
+<img class="kb heroimg" src="assets/omatra-fleet.jpg" alt="OMATRA fleet: SINOTRUK, ASTRA and IVECO vehicles lined up under a clear sky" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,40,78,0.55) 0%, rgba(22,40,78,0.22) 38%, rgba(22,40,78,0) 58%)"></div>
+
+<header class="hdr" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 28px">
+<img class="in" src="assets/omatra-logo-white.png" alt="OMATRA — Orient Agents for Trading Co." style="display: block; height: 56px; width: auto; flex-shrink: 0; object-fit: contain">
+<nav class="in d1 mainnav" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 2px; padding: 6px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); font-size: 14px; font-weight: 500">
+<a class="fx pill" href="#about" style="text-decoration: none; padding: 10px 18px; border-radius: 999px">About</a>
+<a class="fx pill" href="#brands" style="text-decoration: none; padding: 10px 18px; border-radius: 999px">Brands</a>
+<a class="fx pill" href="#aftersales" style="text-decoration: none; padding: 10px 18px; border-radius: 999px">After-sales</a>
+<a class="fx pill" href="#contact" style="text-decoration: none; padding: 10px 18px; border-radius: 999px">Contact</a>
+</nav>
+<div class="in d2" style="display: flex; align-items: center; gap: 10px">
+<span class="langtop" style="display: contents"><a class="fx pill" href="ar.html" lang="ar" style="text-decoration: none; font-family: &quot;IBM Plex Sans Arabic&quot;, sans-serif; font-size: 15px; font-weight: 500; padding: 10px 16px; border-radius: 999px">العربية</a></span>
+<a class="fx btn" href="https://www.omatrasa.com/" target="_blank" rel="noopener" style="text-decoration: none; background: #FFFFFF; color: #113A98; font-weight: 600; font-size: 14px; padding: 13px 22px; border-radius: 999px; display: flex; align-items: center; gap: 8px">Visit website <svg class="arr" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<button class="fx menubtn" type="button" aria-label="Menu" aria-expanded="false" style="width: 44px; height: 44px; flex: 0 0 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.12); color: #FFFFFF; align-items: center; justify-content: center; padding: 0; cursor: pointer">
+<svg class="ico-x" style="display: none" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+<svg class="ico-bars" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</header>
+<nav class="mnav" hidden aria-label="Main" style="position: absolute; top: 80px; left: 16px; right: 16px; z-index: 5; background: #FFFFFF; color: #0B1530; border-radius: 20px; padding: 8px; box-shadow: 0 24px 48px -16px rgba(11,21,48,0.45); display: flex; flex-direction: column">
+<a class="fx mlink" href="#about" style="text-decoration: none; padding: 14px 16px; border-radius: 12px; font-size: 16px; font-weight: 600">About</a>
+<a class="fx mlink" href="#brands" style="text-decoration: none; padding: 14px 16px; border-radius: 12px; font-size: 16px; font-weight: 600">Brands</a>
+<a class="fx mlink" href="#aftersales" style="text-decoration: none; padding: 14px 16px; border-radius: 12px; font-size: 16px; font-weight: 600">After-sales</a>
+<a class="fx mlink" href="#contact" style="text-decoration: none; padding: 14px 16px; border-radius: 12px; font-size: 16px; font-weight: 600">Contact</a>
+</nav>
+
+<div class="herobody px" style="position: relative; width: 100%; max-width: 1100px; margin: 0 auto; box-sizing: border-box; padding: 36px 40px 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+<div class="in d1" style="display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.06); font-size: 13px; font-weight: 500; color: #E3EEFB"><span class="dot" aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #113A98"></span>Since 1977 · Al Khobar, Saudi Arabia</div>
+<h1 class="in d2" style="margin: 0; max-width: 1000px; font-size: clamp(34px, 6.2vw, 60px); font-weight: 300; line-height: 1.1; letter-spacing: -0.03em">Heavy equipment, <strong style="font-weight: 700">built to move the Middle East.</strong></h1>
+<p class="in d3" style="margin: 0; max-width: 640px; font-size: 18px; line-height: 1.7; color: #F2F7FD">OMATRA represents world-class brands in trucks, concrete equipment and tires — backed by a central parts depot and modern service centers across the Kingdom.</p>
+<div class="in d3 btns-m" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 6px">
+<a class="fx btn" href="https://www.omatrasa.com/" target="_blank" rel="noopener" style="text-decoration: none; background: #113A98; color: #FFFFFF; font-weight: 700; font-size: 16px; padding: 18px 32px; border-radius: 999px; display: flex; align-items: center; gap: 10px">Visit website <svg class="arr" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<a class="fx btn" href="#brands" style="text-decoration: none; border: 1px solid rgba(255,255,255,0.55); background: rgba(255,255,255,0.1); color: #FFFFFF; font-weight: 600; font-size: 16px; padding: 18px 30px; border-radius: 999px">Explore our brands</a>
+</div>
+</div>
+<div class="in d4 btns-d" style="position: absolute; left: 0; right: 0; bottom: 44px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 0 24px">
+<a class="fx btn" href="https://www.omatrasa.com/" target="_blank" rel="noopener" style="text-decoration: none; background: #113A98; color: #FFFFFF; font-weight: 700; font-size: 16px; padding: 18px 32px; border-radius: 999px; display: flex; align-items: center; gap: 10px">Visit website <svg class="arr" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<a class="fx btn" href="#brands" style="text-decoration: none; border: 1px solid #FFFFFF; background: #FFFFFF; color: #113A98; box-shadow: 0 10px 30px -12px rgba(11,21,48,0.35); font-weight: 600; font-size: 16px; padding: 18px 30px; border-radius: 999px">Explore our brands</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class="rv px" style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 32px 40px 0; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 32px 64px; text-align: center">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: Montserrat, sans-serif; font-size: 34px; font-weight: 600; line-height: 1.2; color: #113A98">1977</span><span style="font-size: 14px; color: #5B6478">Year founded</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: Montserrat, sans-serif; font-size: 34px; font-weight: 600; line-height: 1.2; color: #113A98">11</span><span style="font-size: 14px; color: #5B6478">Global brands represented</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span dir="ltr" style="font-family: Montserrat, sans-serif; font-size: 34px; font-weight: 600; line-height: 1.2; color: #113A98">800 304 0102</span><span style="font-size: 14px; color: #5B6478">Service hotline</span></div>
+</div>
+</section>
+
+<section style="padding: 40px 0 8px">
+<div style="text-align: center; font-size: 13px; font-weight: 500; color: #5B6478; margin-bottom: 20px">Brands we represent</div>
+<div class="mqw" dir="ltr" style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)">
+<div class="mq" style="display: flex; width: max-content; gap: 80px; padding-right: 80px; font-family: Montserrat, sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 0.08em; color: #9AA6BD">
+<span>ASTRA</span><span>SERMAC</span><span>ARMEC</span><span>PROMETEON</span><span>SINOTRUK</span><span>ALLIANCE</span><span>IVECO</span><span>PIRELLI</span>
+<span aria-hidden="true">ASTRA</span><span aria-hidden="true">SERMAC</span><span aria-hidden="true">ARMEC</span><span aria-hidden="true">PROMETEON</span><span aria-hidden="true">SINOTRUK</span><span aria-hidden="true">ALLIANCE</span><span aria-hidden="true">IVECO</span><span aria-hidden="true">PIRELLI</span>
+</div>
+</div>
+</section>
+
+<section class="px" id="about" style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 64px 40px">
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 40px 80px; align-items: flex-end">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #113A98">About OMATRA</div>
+<h2 style="margin: 0; font-size: clamp(30px, 5.2vw, 44px); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em">A dependable partner <strong style="font-weight: 700; color: #113A98">for a growing market.</strong></h2>
+</div>
+<p style="flex: 1 1 380px; min-width: 0; margin: 0; font-size: 17px; line-height: 1.8; color: #4A5468">Founded in 1977 and based in Saudi Arabia, OMATRA supplies quality products and services in mechanical works, transport vehicles and industrial supplies — serving the Middle East with brands contractors and fleet owners trust.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 40px">
+<div class="rv fx lift" style="flex: 1 1 280px; min-width: 0; background: #F4F7FC; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<div class="ic" style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; color: #113A98; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+<div style="font-size: 20px; font-weight: 600; padding-top: 8px">Transport vehicles</div>
+<div style="font-size: 15px; line-height: 1.65; color: #5B6478">Heavy-duty trucks, tractor heads and dumpers.</div>
+</div>
+<div class="rv fx lift" style="flex: 1 1 280px; min-width: 0; background: #F4F7FC; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<div class="ic" style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; color: #113A98; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l8-6 8 6v10M9 20v-6h6v6"/></svg></div>
+<div style="font-size: 20px; font-weight: 600; padding-top: 8px">Concrete equipment</div>
+<div style="font-size: 15px; line-height: 1.65; color: #5B6478">Truck-mounted pumps and transit mixers.</div>
+</div>
+<div class="rv fx lift" style="flex: 1 1 280px; min-width: 0; background: #F4F7FC; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<div class="ic" style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; color: #113A98; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/></svg></div>
+<div style="font-size: 20px; font-weight: 600; padding-top: 8px">Tires</div>
+<div style="font-size: 15px; line-height: 1.65; color: #5B6478">Commercial, OTR and agricultural ranges.</div>
+</div>
+</div>
+</section>
+
+<section id="brands" style="background: #F4F7FC; padding: 72px 0">
+<div class="px" style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 0 40px; display: flex; flex-direction: column; gap: 40px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 680px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #113A98">Our brands</div>
+<h2 style="margin: 0; font-size: clamp(30px, 5.2vw, 44px); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em">The brands <strong style="font-weight: 700; color: #113A98">driven by OMATRA.</strong></h2>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 20px; max-width: 420px">
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #5B6478">Italian engineering, Chinese scale and global tire leaders — sold, supported and serviced locally.</p>
+<div style="display: flex; gap: 10px">
+<button class="fx nav car-prev" type="button" aria-label="Previous brand" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #C9D4E6; background: #FFFFFF; color: #113A98; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform: scaleX(-1)"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+<button class="fx nav car-next" type="button" aria-label="Next brand" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #113A98; background: #113A98; color: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+</div>
+</div>
+<div class="track" role="region" aria-label="Brands carousel" tabindex="0" style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 10px 4px 36px; margin: -10px -4px -36px">
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">ASTRA truck photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Made in Italy</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">ASTRA</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about ASTRA" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">Heavy-duty on/off-road trucks, rigid dumpers and tractor heads for quarry, construction and defense.</p>
+</div>
+</article>
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">SERMAC concrete pump photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">20–65 m booms</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">SERMAC</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about SERMAC" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">Truck-mounted concrete pumps, trailer pumps and stationary placing booms.</p>
+</div>
+</article>
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">ARMEC transit mixer photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Made in Italy</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">ARMEC</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about ARMEC" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">Truck-mounted transit mixers, built in a dedicated 1,500 m² Italian factory.</p>
+</div>
+</article>
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">PROMETEON tire photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Pirelli</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">PROMETEON</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about PROMETEON" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">Tires for light, medium and heavy vehicles, plus earthmoving and agricultural machinery.</p>
+</div>
+</article>
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">SINOTRUK truck photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Commercial trucks</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">SINOTRUK</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about SINOTRUK" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">A leading Chinese commercial truck maker with a strong focus on sustainability.</p>
+</div>
+</article>
+<article class="slide fx lift card" style="background: #FFFFFF; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; aspect-ratio: 16 / 10; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">ALLIANCE tire photo</div>
+<span style="position: absolute; top: 16px; inset-inline-start: 16px; background: rgba(255,255,255,0.94); color: #113A98; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px">Yokohama Group</span>
+</div>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<h3 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.06em">ALLIANCE</h3>
+<a class="fx go" href="https://www.omatrasa.com/" target="_blank" rel="noopener" aria-label="Know more about ALLIANCE" style="flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D5DEEC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 1.7; color: #5B6478">Commercial and off-highway tires with more than 70 years of heritage.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="px" id="aftersales" style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 72px 40px; display: flex; flex-wrap: wrap; gap: 64px 80px; align-items: center">
+<div class="rv media" style="flex: 1 1 480px; min-width: 0; position: relative; aspect-ratio: 16 / 11; border-radius: 28px; overflow: hidden">
+<div class="ph" data-image-slot style="position: absolute; inset: 0; width: 100%; height: 100%; background: #E3EAF5; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5B6478">Parts depot / workshop photo</div>
+<div style="position: absolute; bottom: 24px; inset-inline-start: 24px; background: #FFFFFF; border-radius: 18px; padding: 16px 22px; box-shadow: 0 20px 40px -16px rgba(11,21,48,0.35); display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 12px; font-weight: 500; color: #5B6478">Service hotline</span>
+<span dir="ltr" style="font-family: Montserrat, sans-serif; font-size: 22px; font-weight: 700; color: #113A98">800 304 0102</span>
+</div>
+</div>
+<div class="rv" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #113A98">After-sales</div>
+<h2 style="margin: 0; font-size: clamp(30px, 5.2vw, 44px); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em">Uptime is <strong style="font-weight: 700; color: #113A98">part of the deal.</strong></h2>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div class="fx lift" style="display: flex; gap: 18px; padding: 20px; border-radius: 20px">
+<div class="ic" style="flex: 0 0 52px; height: 52px; border-radius: 14px; background: #EAF2FC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 18px; font-weight: 600">Central parts depot</div><div style="font-size: 15px; line-height: 1.65; color: #5B6478">Genuine spare parts stocked for every machine we sell.</div></div>
+</div>
+<div class="fx lift" style="display: flex; gap: 18px; padding: 20px; border-radius: 20px">
+<div class="ic" style="flex: 0 0 52px; height: 52px; border-radius: 14px; background: #EAF2FC; color: #113A98; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></svg></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 18px; font-weight: 600">Modern service centers</div><div style="font-size: 15px; line-height: 1.65; color: #5B6478">Trained technicians and up-to-date maintenance technology.</div></div>
+</div>
+</div>
+<a class="fx btn" href="tel:8003040102" style="align-self: flex-start; text-decoration: none; background: #113A98; color: #FFFFFF; font-weight: 600; font-size: 15px; padding: 17px 28px; border-radius: 999px; display: flex; align-items: center; gap: 10px">Call the service hotline <svg class="arr" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</section>
+
+<section id="contact" style="padding: 0 16px">
+<div class="cta" style="position: relative; overflow: hidden; border-radius: 28px; background: #113A98; color: #FFFFFF; padding: 72px 40px; text-align: center">
+<div class="spin" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 640px; height: 640px; margin: -320px 0 0 -320px; border-radius: 50%; border: 1px dashed rgba(255,255,255,0.22)"></div>
+<div class="spin2" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 1000px; height: 1000px; margin: -500px 0 0 -500px; border-radius: 50%; border: 1px dashed rgba(255,255,255,0.12)"></div>
+<div class="rv" style="position: relative; max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<h2 style="margin: 0; color: #FFFFFF; font-size: clamp(30px, 5.2vw, 44px); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em">Planning your next <strong style="font-weight: 700">fleet or project?</strong></h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.75; color: #D6E2F5">Our sales team will match you with the right equipment, financing and support.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 10px">
+<a class="fx btn" href="https://www.omatrasa.com/" target="_blank" rel="noopener" style="text-decoration: none; background: #FFFFFF; color: #113A98; font-weight: 700; font-size: 16px; padding: 18px 32px; border-radius: 999px; display: flex; align-items: center; gap: 10px">Visit website <svg class="arr" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+<a class="fx btn" href="mailto:info@omatrasa.com" style="text-decoration: none; border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; font-weight: 600; font-size: 15px; padding: 17px 30px; border-radius: 999px">Contact sales</a>
+<a class="fx btn" href="tel:8003040102" style="text-decoration: none; border: 1px solid rgba(255,255,255,0.4); color: #FFFFFF; font-weight: 600; font-size: 15px; padding: 17px 30px; border-radius: 999px">Call <span dir="ltr">800 304 0102</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="px" style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 56px 40px 28px; color: #5B6478; font-size: 15px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between">
+<div style="flex: 1 1 300px; max-width: 380px; display: flex; flex-direction: column; gap: 20px">
+<img src="assets/omatra-logo-color.png" alt="OMATRA — Orient Agents for Trading Co." style="display: block; height: 64px; width: auto; max-width: 100%; align-self: flex-start; object-fit: contain">
+<p style="margin: 0; line-height: 1.75">Orient Agents for Trading Co. — quality products and services in mechanical works, transport vehicles and industrial supplies since 1977.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-weight: 600; color: #0B1530; padding-bottom: 4px">Get in touch</div>
+<a class="nl" href="https://www.google.com/maps/search/?api=1&amp;query=Building+2663+Street+12+Sinaiyah+Ath+Thuqbah+Al+Khobar+34626" target="_blank" rel="noopener" style="text-decoration: none; align-self: flex-start; line-height: 1.7; max-width: 300px">Sinaiyah Ath Thuqbah District, Street 12,<br>Building 2663, 8216<br>Al Khobar 34626, Saudi Arabia</a>
+<a class="nl" href="tel:8003040102" dir="ltr" style="text-decoration: none; align-self: flex-start">800 304 0102</a>
+<a class="nl" href="mailto:info@omatrasa.com" style="text-decoration: none; align-self: flex-start">info@omatrasa.com</a>
+<a class="nl" href="https://www.omatrasa.com/" target="_blank" rel="noopener" style="text-decoration: none; align-self: flex-start; color: #113A98; font-weight: 600">www.omatrasa.com</a>
+</div>
+</div>
+<div style="margin-top: 36px; padding-top: 20px; border-top: 1px solid #E3EAF5; font-size: 13px; color: #6B7487">© 2026 Omatra Group. All rights reserved.</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  // Mobile menu
+  var btn = document.querySelector('.menubtn'), nav = document.querySelector('.mnav');
+  function setMenu(open) {
+    nav.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.querySelector('.ico-x').style.display = open ? '' : 'none';
+    btn.querySelector('.ico-bars').style.display = open ? 'none' : '';
+  }
+  if (btn && nav) {
+    setMenu(false);
+    btn.addEventListener('click', function () { setMenu(nav.hidden); });
+    nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  }
+
+  // Brands carousel
+  var track = document.querySelector('.track');
+  if (!track) return;
+  var hover = false;
+  function go(n) {
+    var card = track.firstElementChild;
+    var step = (card ? card.getBoundingClientRect().width : 320) + 24;
+    var dir = getComputedStyle(track).direction === 'rtl' ? -1 : 1;
+    var max = track.scrollWidth - track.clientWidth;
+    var pos = Math.abs(track.scrollLeft);
+    if (n > 0 && pos >= max - 4) { track.scrollTo({ left: 0, behavior: 'smooth' }); return; }
+    if (n < 0 && pos <= 4) { track.scrollTo({ left: max * dir, behavior: 'smooth' }); return; }
+    track.scrollBy({ left: n * step * dir, behavior: 'smooth' });
+  }
+  document.querySelector('.car-prev').addEventListener('click', function () { go(-1); });
+  document.querySelector('.car-next').addEventListener('click', function () { go(1); });
+  ['mouseenter', 'touchstart', 'focusin'].forEach(function (ev) { track.addEventListener(ev, function () { hover = true; }, { passive: true }); });
+  ['mouseleave', 'focusout'].forEach(function (ev) { track.addEventListener(ev, function () { hover = false; }); });
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) setInterval(function () { if (!hover && !document.hidden) go(1); }, 5000);
+})();
+</script>
+</body>
+</html>
